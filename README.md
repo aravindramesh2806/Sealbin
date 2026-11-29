@@ -13,7 +13,7 @@ Taking out the trash means tying a full bag, dealing with drips, and finding a n
 
 - **Your own bags.** Standard 13-gallon bags, on a roll or in a dispenser box. Drawstring, flap-tie and plain all work. No proprietary liners.
 - **One job for the person.** Fill, press, lift, ready: the only thing a person does is lift the closed bag out.
-- **Two ways to close.** If the bag has a drawstring, hooks on a rim track pull it; if not, tuck paddles flatten the mouth and heat-seal jaws close it.
+- **Works with or without a drawstring.** Hooks sweep a rim track to check for a drawstring; a bag without one has its sides tucked in and is closed by heat-seal jaws.
 - **Kitchen-grade look.** Brushed stainless body, matte black lid housing; every mechanism lives in the lid.
 - **Status at a glance.** A ring on the seal button: white when ready, amber when full, blue while working.
 
